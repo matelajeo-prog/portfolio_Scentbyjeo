@@ -1,0 +1,29 @@
+{
+  "name": "portfolio_scentbyjeo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "lint": "eslint .",
+  "validate": "html-validate \"*.html\"",
+  "build": "echo \"Static site, no build step needed\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matelajeo-prog/portfolio_Scentbyjeo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/matelajeo-prog/portfolio_Scentbyjeo/issues"
+  },
+  "homepage": "https://github.com/matelajeo-prog/portfolio_Scentbyjeo#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "html-validate": "^11.29.0"
+  }
+}
